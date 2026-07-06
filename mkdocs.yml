@@ -1,0 +1,37 @@
+site_name: DU Law SBA First-Generation Law Student Guide
+#site_url: https://burrm.github.io/
+
+nav:
+  - Home: index.md      
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      primary: red
+      scheme: default
+      toggle:
+        icon: material/brightness-7 
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - media : "(prefers-color-scheme: dark)"
+      primary: red
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: 'Charis SIL'
+    code: 'Roboto Mono'
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.sections
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+plugins:
+  - search
+extra:
+  generator: false
